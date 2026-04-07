@@ -1,0 +1,15 @@
+◇ injecting env (2) from .env.local // tip: ⌁ auth for agents [www.vestauth.com]
+Users: 501 null
+Apps: 0 null
+History: null {
+  code: 'PGRST205',
+  details: null,
+  hint: null,
+  message: "Could not find the table 'public.spending_history' in the schema cache"
+}
+Payments: null {
+  code: 'PGRST205',
+  details: null,
+  hint: null,
+  message: "Could not find the table 'public.payments' in the schema cache"
+}
