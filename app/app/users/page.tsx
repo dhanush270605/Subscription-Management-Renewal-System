@@ -67,7 +67,7 @@ export default function UsersPage() {
     setShowManage(null);
   };
 
-  const departments = [...new Set(users.map(u => u.department).filter(Boolean))].sort();
+  
 
   const filtered = users.filter(u => {
     const q = search.toLowerCase();
